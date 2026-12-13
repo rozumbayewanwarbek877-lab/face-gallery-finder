@@ -50,4 +50,8 @@ dependencies {
 
     // Yuzni aniqlash (ML Kit)
     implementation("com.google.mlkit:face-detection:16.1.7")
+
+    // Fon oqimida qidiruv (Coroutines)
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.8.1")
 }
